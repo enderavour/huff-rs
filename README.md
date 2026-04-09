@@ -10,6 +10,8 @@
 ```cmd
 git clone https://github.com/enderavour/huff-rs.git
 cd huff-rs
-cargo run
+
+cargo run -- compress input.txt output.huff
+cargo run -- decompress input.huff output.txt
 ```
 - Contributors and improvement ideas are welcomed.
